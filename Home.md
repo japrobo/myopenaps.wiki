@@ -1,0 +1,3 @@
+tail -F /tmp/output
+
+
