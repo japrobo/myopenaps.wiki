@@ -4,6 +4,8 @@ tail -F /tmp/output /var/mail/pi
 
 sudo journalctl -f
 
+fuser -v /home/pi/myopenaps.lck
+
 
 ## ## How to make a new myopenaps from back up. 
 
