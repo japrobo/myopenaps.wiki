@@ -2,7 +2,8 @@ tail -F /tmp/output
 sudo journalctl -f
 
 
-How to make a new myopenaps from back up.
+How to make a new myopenaps from back up. 
+
 1. Install Openaps  
 
 1. Restore from github: git pull https://github.com/japrobo/myopenaps.git  
