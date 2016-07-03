@@ -1,4 +1,7 @@
-tail -F /tmp/output
+## Useful commands:  
+
+tail -F /tmp/output /var/mail/pi
+
 sudo journalctl -f
 
 
