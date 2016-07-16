@@ -1,1 +1,1 @@
-'sudo apt-get install libmtp-runtime'  - set Sat 12:30pm, RPi1
+'sudo apt-get install libmtp-runtime'  - set Sat 12:30pm, RPi1 (also on RPi2 2:52pm)
