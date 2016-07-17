@@ -1,3 +1,0 @@
-'sudo apt-get install libmtp-runtime'  - set Sat 12:30pm, RPi1 (also on RPi2 2:52pm)
-
-preflight ! bash -c "openaps wait-for-silence && rm -f monitor/clock.json && openaps report invoke monitor/clock.json >/dev/null 2>/dev/null && grep -q T monitor/clock.json && echo -n \"mmtune: \" && openaps use pump mmtune && echo PREFLIGHT OK || ( mm-stick warmup || sudo oref0-reset-usb; echo PREFLIGHT FAIL; exit 1 )"
