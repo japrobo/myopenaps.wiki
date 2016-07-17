@@ -9,3 +9,5 @@ $ git ls-files . --ignored --exclude-standard --others
 
 # List untracked files
 $ git ls-files . --exclude-standard --others
+
+git update-index --assume-unchanged path/to/file
