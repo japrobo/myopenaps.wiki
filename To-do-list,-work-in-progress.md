@@ -11,3 +11,15 @@ $ git ls-files . --ignored --exclude-standard --others
 $ git ls-files . --exclude-standard --others
 
 git update-index --assume-unchanged path/to/file
+
+pi@raspberrypi2:~/myopenaps $ git ls-files . --exclude-standard --others
+monitor/glucose.json
+pi@raspberrypi2:~/myopenaps $ git update-index --assume-unchanged monitor
+fatal: Unable to mark file monitor
+pi@raspberrypi2:~/myopenaps $ git update-index --assume-unchanged monitor/
+Ignoring path monitor/
+pi@raspberrypi2:~/myopenaps $ git update-index --assume-unchanged enact/
+Ignoring path enact/
+pi@raspberrypi2:~/myopenaps $ git update-index --assume-unchanged nightscout/
+Ignoring path nightscout/
+pi@raspberrypi2:~/myopenaps $ git update-index --assume-unchanged settings/
