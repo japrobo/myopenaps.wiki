@@ -6,6 +6,8 @@ sudo journalctl -f
 
 fuser -v /home/pi/myopenaps.lck
 
+ssh -T git@github.com
+
 
 ## ## How to make a new myopenaps from back up. 
 
