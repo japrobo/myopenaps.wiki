@@ -1,4 +1,7 @@
-1. openaps alias add preflight ‘! bash -c "openaps wait-for-silence && rm -f monitor/clock.json && openaps report invoke monitor/clock.json >/dev/null 2>/dev/null && grep -q T monitor/clock.json && echo PREFLIGHT OK || (openaps mmtune || sudo oref0-reset-usb; echo PREFLIGHT FAIL; exit 1 )"’
+1. Fix meal
+openaps use meal shell JSON "monitor/meal.json monitor/pumphistory.json settings/profile.json monitor/clock.json"
+
+2. openaps alias add preflight ‘! bash -c "openaps wait-for-silence && rm -f monitor/clock.json && openaps report invoke monitor/clock.json >/dev/null 2>/dev/null && grep -q T monitor/clock.json && echo PREFLIGHT OK || (openaps mmtune || sudo oref0-reset-usb; echo PREFLIGHT FAIL; exit 1 )"’
 
 1. Also, WIFI settings.
 
