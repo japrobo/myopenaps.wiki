@@ -13,6 +13,35 @@ $ git ls-files . --ignored --exclude-standard --others
 # List untracked files
 $ git ls-files . --exclude-standard --others
 
+openaps report add monitor/upload-status.json JSON ns-status shell "monitor/clock-zoned.json monitor/iob.json enact/suggested.json enact/enacted.json monitor/battery.json monitor/reservoir.json monitor/status.json"
+
+
+openaps use ns shell status monitor/clock-zoned.json monitor/iob.json enact/suggested.json enact/enacted.json monitor/battery.json monitor/reservoir.json monitor/status.json
+
+openaps use ns-status shell JSON monitor/clock-zoned.json monitor/iob.json enact/suggested.json enact/enacted.json monitor/battery.json monitor/reservoir.json monitor/status.json
+
+[report "monitor/upload-status.json"]
+suggested = enact/suggested.json
+status = monitor/status.json
+use = shell
+reservoir = monitor/reservoir.json
+reporter = JSON
+battery = monitor/battery.json
+clock = monitor/clock-zoned.json
+json_default = True
+device = ns-status
+remainder = 
+iob = monitor/iob.json
+enacted = enact/enacted.json
+
+[report "monitor/upload-status.json"]
+oper = status
+use = shell
+reporter = JSON
+json_default = True
+device = ns
+remainder = monitor/clock-zoned.json monitor/iob.json enact/suggested.json enact/enacted.json monitor/battery.json monitor/reservoir.json monitor/status.json
+
 git update-index --assume-unchanged path/to/file
 
 pi@raspberrypi2:~/myopenaps $ git ls-files . --exclude-standard --others
