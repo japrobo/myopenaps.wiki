@@ -22,3 +22,5 @@ Input your home wifi next: wpa_passphrase "<my_SSID_home>" "<my_home_network_pas
 You will also want to edit /etc/network/interfaces to change the following line from iface wlan0 inet manual to iface wlan0 inet dhcp
 
 To accomplish this input sudo nano /etc/network/interfaces and change manual to dhcp on the line that has iface wlan0 inet
+
+Type exit to leave the root user
