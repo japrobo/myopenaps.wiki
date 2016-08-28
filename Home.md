@@ -15,14 +15,16 @@ ssh -T git@github.com
 
 2. Install git: sudo apt-get install git
 
-3. Restore from github: git pull https://github.com/japrobo/myopenaps.git  
+3. Install mmeowlink
 
-4. Add pump.ini file: nano pump.ini      ******_add text stored in lastpass_******
+4. Restore from github: git pull https://github.com/japrobo/myopenaps.git  
 
-5. Edit crontab: cat crontabbackup, copy crontabbackup into crontab -e, then go to last pass to get ******_NIGHTSCOUT and API_SECRET, and crontab backup file script_****** and add that to the crontab -e
+5. Add pump.ini file: nano pump.ini      ******_add text stored in lastpass_******
 
-6. echo $PATH and copy that path into crontab -e
+6. Edit crontab: cat crontabbackup, copy crontabbackup into crontab -e, then go to last pass to get ******_NIGHTSCOUT and API_SECRET, and crontab backup file script_****** and add that to the crontab -e
 
-7. Edit profile: nano ~/.profile         ******_add text stored in lastpass_******
+7. echo $PATH and copy that path into crontab -e
+
+8. Edit profile: nano ~/.profile         ******_add text stored in lastpass_******
 
 
