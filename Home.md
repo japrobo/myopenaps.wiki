@@ -13,7 +13,7 @@ ssh -T git@github.com
 
 1. Install Openaps  
 
-2. Install git
+2. Install git: sudo apt-get install git
 
 3. Restore from github: git pull https://github.com/japrobo/myopenaps.git  
 
